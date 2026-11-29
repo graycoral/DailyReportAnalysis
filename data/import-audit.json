@@ -1,7 +1,7 @@
 {
-  "count": 46,
+  "count": 47,
   "from_date": "2026-09-20",
-  "through_date": "2026-11-27",
+  "through_date": "2026-11-30",
   "records": [
     {
       "date": "2026-09-20",
@@ -782,6 +782,23 @@
           "name": "autonomous_driving_daily_2026-11-27.pptx",
           "path": "data/reports/2026-11-27/autonomous_driving_daily_2026-11-27.pptx",
           "sha256": "50da0f248f913a2071fb462bd552c1d70e0641ac1d4cfa9f8c9efdfaefb9ff19"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "GAC·DiDi R2 910대 누적 인도·광주 1호차 투입 예정",
+      "verification": "data/reports 폴더 스캔; SHA-256 기록",
+      "attachments": [
+        {
+          "name": "autonomous_driving_daily_2026-11-30.md",
+          "path": "data/reports/2026-11-30/autonomous_driving_daily_2026-11-30.md",
+          "sha256": "39ffd2663f97618d87c5a6ea975d7c66627aed2bd82d71e3e3672af777bd1ac2"
+        },
+        {
+          "name": "autonomous_driving_daily_2026-11-30.pptx",
+          "path": "data/reports/2026-11-30/autonomous_driving_daily_2026-11-30.pptx",
+          "sha256": "28b1402f549eb2b08785c9b86629bc69ca55d1114a03d390dbaf52428d85fa0b"
         }
       ]
     }
