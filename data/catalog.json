@@ -4606,6 +4606,118 @@
   ],
   "events": [
     {
+      "id": "gac-didi-r2-910-deliveries-20261127",
+      "date": "2026-11-27",
+      "title": "GAC·DiDi R2 Robotaxi 누적 910대 인도",
+      "status": "양산 인도 달성·L4 시범운영 순차 배치",
+      "report_id": "2026-11-30",
+      "detail": "GAC Group 총경리는 공동 개발한 L4 R2 Robotaxi의 누적 인도가 910대이며 Beijing Yizhuang과 Guangzhou Huangpu의 L4 시범운영에 순차 투입 중이라고 밝혔다. 910대는 인도 누계이며 전량 활성 운행·승객 운송·driver-out을 뜻하지 않는다.",
+      "companies": [
+        "GAC Group",
+        "DiDi Autonomous Driving"
+      ],
+      "sources": [
+        {
+          "title": "Sina Tech: GAC·DiDi R2 누적 910대 인도",
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7808885.shtml"
+        },
+        {
+          "title": "GAC Group: GAC Aion·DiDi R2 공식 인도",
+          "url": "https://www.gacgroup.com/cn/tech/detail?baseid=19077"
+        }
+      ]
+    },
+    {
+      "id": "gwangju-first-vehicle-road-test-readiness-20261130",
+      "date": "2026-11-30",
+      "title": "광주 실증도시 1호 차량 공도 투입 예정",
+      "status": "시험운전자 동승 현장실증 예정·기준 시각 완료 미확인",
+      "report_id": "2026-11-30",
+      "detail": "국토교통부는 안전성 확인과 운행기반 준비를 마친 1호 차량을 11월 30일 광주 주요 간선도로에 투입한다고 발표했다. 2027년 상반기까지 시험운전자가 운전석에 탑승하며 2026년 11월 30일 07:39 KST 기준 실제 첫 운행 완료는 별도 확인되지 않았다.",
+      "companies": [],
+      "sources": [
+        {
+          "title": "국토교통부: 광주 실증도시 30일 1호차 실제 도로",
+          "url": "https://molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092658"
+        }
+      ]
+    },
+    {
+      "id": "weride-rakta-al-marjan-public-passenger-trial-20261128",
+      "date": "2026-11-28",
+      "title": "WeRide·RAKTA Al Marjan Island 무료 공개 승객 실증 전환",
+      "status": "무료 공개 승객 실증·안전요원 제거 미확인",
+      "report_id": "2026-11-30",
+      "detail": "Al Marjan Island Robobus가 필수 시험거리를 마치고 초기 차량시험에서 주민·방문객 무료 승객 실증으로 전환했다. 최신 보도는 safety officer 제거를 확인하지 않으며 2025년 공식 운영안은 safety officer 동승과 후속 driverless 단계를 구분했다.",
+      "companies": [
+        "WeRide"
+      ],
+      "sources": [
+        {
+          "title": "Khaleej Times: RAK 무료 Robobus 승객 실증",
+          "url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-offers-free-rides-on-driverless-buses-ahead-of-2027-launch"
+        },
+        {
+          "title": "WeRide: Robotaxi and Robobus pilots in RAK",
+          "url": "https://ir.weride.ai/news-releases/news-release-details/weride-launches-robotaxi-and-robobus-pilots-ras-al-khaimah"
+        },
+        {
+          "title": "RAKTA: Pilot Phase of Autonomous Vehicles",
+          "url": "https://www.rakta.gov.ae/news/rakta-launches-pilot-phase-of-autonomous-vehicles-in-ras-al-khaimah/"
+        }
+      ]
+    },
+    {
+      "id": "rakta-caocao-autonomous-taxi-evaluation-mou-20261126",
+      "date": "2026-11-26",
+      "title": "RAKTA·CaoCao Mobility 자율택시 평가 MOU",
+      "status": "5단계 안전평가 협력·시험 및 승인 전",
+      "report_id": "2026-11-30",
+      "detail": "RAKTA와 CaoCao Mobility는 Geely 기반 자율택시의 Ras Al Khaimah 적합성을 5단계 안전평가로 검증하기로 했다. 지정 노선 제한 시험은 평가 통과와 별도 RAKTA 승인을 전제로 하며 시험 개시·허가·승객 운송은 확인되지 않았다.",
+      "companies": [
+        "CaoCao Mobility"
+      ],
+      "sources": [
+        {
+          "title": "RAKTA: CaoCao Mobility autonomous taxi evaluation MOU",
+          "url": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/"
+        }
+      ]
+    },
+    {
+      "id": "saic-maxus-neolix-robovan-10000-20261128",
+      "date": "2026-11-28",
+      "title": "SAIC MAXUS Dana RoboVAN 10,000번째 차량 Neolix 인도",
+      "status": "모델 누적 생산·공급 이정표",
+      "report_id": "2026-11-30",
+      "detail": "SAIC Motor는 Guangzhou Auto Show에서 SAIC MAXUS Dana RoboVAN 10,000번째 차량을 Neolix에 인도했다고 발표했다. 해당 모델의 생산·인도 누계이며 실제 활성 무인 fleet 10,000대나 지역별 허가·ODD를 뜻하지 않는다.",
+      "companies": [
+        "SAIC MAXUS",
+        "Neolix"
+      ],
+      "sources": [
+        {
+          "title": "SAIC Motor: Dana RoboVAN 10,000번째 인도",
+          "url": "https://www.saicmotor.com/m/xwzx/xwk/2026/65891.shtml"
+        }
+      ]
+    },
+    {
+      "id": "korea-av-demo-zone-2025-evaluation-published-20261129",
+      "date": "2026-11-29",
+      "title": "2025년 자율주행 시범운행지구 운영성과 평가 공개",
+      "status": "17개 시·도·41개 지구 연례 평가·별도 제재 없음",
+      "report_id": "2026-11-30",
+      "detail": "국토교통부는 2025년 상반기까지 지정돼 1년 이상 운영된 17개 시·도·41개 지구의 운영성과를 시·도 단위로 평가해 공개했다. 이번 공고 자체는 신규 허가·지구 지정·정지·취소 또는 별도 제재 명령이 아니다.",
+      "companies": [],
+      "sources": [
+        {
+          "title": "국토교통부: 2025 시범운행지구 운영성과 평가",
+          "url": "https://www.molit.go.kr/USR/BORD0201/m_69/DTL.jsp?id=N01_B&mode=view&idx=270598"
+        }
+      ]
+    },
+    {
       "id": "bolt-pony-ai-luxembourg-l4-road-test-20261126",
       "date": "2026-11-26",
       "title": "Bolt·Pony.ai Luxembourg L4 공공도로 시험 개시",
@@ -6709,6 +6821,41 @@
   ],
   "entities": [
     {
+      "id": "gac-group",
+      "label": "GAC Group",
+      "kind": "기업"
+    },
+    {
+      "id": "didi-autonomous-driving",
+      "label": "DiDi Autonomous Driving",
+      "kind": "기업"
+    },
+    {
+      "id": "saic-maxus",
+      "label": "SAIC MAXUS",
+      "kind": "기업"
+    },
+    {
+      "id": "weride",
+      "label": "WeRide",
+      "kind": "기업"
+    },
+    {
+      "id": "caocao-mobility",
+      "label": "CaoCao Mobility",
+      "kind": "기업"
+    },
+    {
+      "id": "rakta",
+      "label": "Ras Al Khaimah Transport Authority",
+      "kind": "기관"
+    },
+    {
+      "id": "ras-al-khaimah",
+      "label": "Ras Al Khaimah",
+      "kind": "지역"
+    },
+    {
       "id": "xpeng",
       "label": "XPENG",
       "kind": "기업"
@@ -7145,6 +7292,78 @@
     }
   ],
   "relations": [
+    {
+      "id": "gac-didi-r2-910-deliveries-20261127",
+      "from": "gac-group",
+      "to": "didi-autonomous-driving",
+      "label": "R2 Robotaxi 공동개발·양산 인도",
+      "status": "누적 910대 인도·시범운영 순차 배치",
+      "report_id": "2026-11-30",
+      "evidence": "GAC Group 총경리 발언과 GAC 공식 초기 인도 자료는 양사가 공동 개발한 R2 Robotaxi의 누적 인도가 910대이며 Beijing Yizhuang·Guangzhou Huangpu의 L4 시범운영에 순차 배치 중이라고 명시한다.",
+      "sources": [
+        {
+          "title": "Sina Tech: GAC·DiDi R2 누적 910대 인도",
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7808885.shtml"
+        },
+        {
+          "title": "GAC Group: GAC Aion·DiDi R2 공식 인도",
+          "url": "https://www.gacgroup.com/cn/tech/detail?baseid=19077"
+        }
+      ]
+    },
+    {
+      "id": "saic-maxus-neolix-robovan-10000-20261128",
+      "from": "saic-maxus",
+      "to": "neolix",
+      "label": "Dana RoboVAN 공급",
+      "status": "10,000번째 차량 인도",
+      "report_id": "2026-11-30",
+      "evidence": "SAIC Motor 공식 발표는 Guangzhou Auto Show에서 SAIC MAXUS Dana RoboVAN 10,000번째 차량을 Neolix에 인도했다고 명시한다.",
+      "sources": [
+        {
+          "title": "SAIC Motor: Dana RoboVAN 10,000번째 인도",
+          "url": "https://www.saicmotor.com/m/xwzx/xwk/2026/65891.shtml"
+        }
+      ]
+    },
+    {
+      "id": "rakta-caocao-autonomous-taxi-evaluation-mou-20261126",
+      "from": "caocao-mobility",
+      "to": "rakta",
+      "label": "자율택시 현지 안전평가 MOU",
+      "status": "평가 협력·시험 및 승인 전",
+      "report_id": "2026-11-30",
+      "evidence": "RAKTA 공식 발표는 CaoCao Mobility와 Geely 기반 자율택시의 현지 적합성을 5단계 안전평가로 검증하는 MOU를 체결했고 제한 시험은 평가 통과와 별도 승인 조건이라고 명시한다.",
+      "sources": [
+        {
+          "title": "RAKTA: CaoCao Mobility autonomous taxi evaluation MOU",
+          "url": "https://www.rakta.gov.ae/news/rakta-signs-memorandum-of-understanding-with-caocao-mobility-to-evaluate-autonomous-taxi-solutions-in-ras-al-khaimah/"
+        }
+      ]
+    },
+    {
+      "id": "weride-rakta-al-marjan-public-passenger-trial-20261128",
+      "from": "weride",
+      "to": "rakta",
+      "label": "Al Marjan Island Robobus 실증",
+      "status": "무료 공개 승객 실증·안전요원 제거 미확인",
+      "report_id": "2026-11-30",
+      "evidence": "Khaleej Times의 RAKTA 담당자 인용은 Al Marjan Island Robobus가 필수 시험거리 완료 뒤 무료 공개 승객 실증으로 전환했다고 설명한다. WeRide·RAKTA 공식 기존 자료는 safety officer 동승과 후속 driverless 단계를 구분한다.",
+      "sources": [
+        {
+          "title": "Khaleej Times: RAK 무료 Robobus 승객 실증",
+          "url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-offers-free-rides-on-driverless-buses-ahead-of-2027-launch"
+        },
+        {
+          "title": "WeRide: Robotaxi and Robobus pilots in RAK",
+          "url": "https://ir.weride.ai/news-releases/news-release-details/weride-launches-robotaxi-and-robobus-pilots-ras-al-khaimah"
+        },
+        {
+          "title": "RAKTA: Pilot Phase of Autonomous Vehicles",
+          "url": "https://www.rakta.gov.ae/news/rakta-launches-pilot-phase-of-autonomous-vehicles-in-ras-al-khaimah/"
+        }
+      ]
+    },
     {
       "id": "bolt-pony-ai-luxembourg-l4-road-test-20261126",
       "from": "bolt",
