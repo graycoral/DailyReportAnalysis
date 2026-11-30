@@ -4762,6 +4762,105 @@
   ],
   "events": [
     {
+      "id": "gwangju-first-vehicle-road-test-start-20261130",
+      "date": "2026-11-30",
+      "title": "광주 실증도시 1호 차량 공도 실증 개시",
+      "status": "시험운전자 동승 공도 실증 개시",
+      "report_id": "2026-12-01",
+      "detail": "광주광역시는 11월 30일 1호 자율주행차가 광산구·북구·서구 일부 공공도로에서 실제 실증 운행을 시작했다고 확인했다. 운전석에는 시험운전자 1명이 탑승해 즉시 개입할 수 있으며 승객 대상 driver-out 상용서비스는 아니다.",
+      "companies": [],
+      "sources": [
+        {
+          "title": "광주광역시: 운행정보 및 안전수칙 안내",
+          "url": "https://www.gwangju.go.kr/economy/contentsView.do?pageId=economy144"
+        },
+        {
+          "title": "연합뉴스: 광주도심 자율주행 1호차 운행 시작",
+          "url": "https://www.yna.co.kr/view/AKR20261130094700054"
+        }
+      ]
+    },
+    {
+      "id": "pony-ai-changsha-road-test-approval-20261130",
+      "date": "2026-11-30",
+      "title": "Pony.ai 창사 Gen-7 Robotaxi 도로시험 승인",
+      "status": "시험 승인·시험번호판 확보·실제 시험 개시 전",
+      "report_id": "2026-12-01",
+      "detail": "창사시가 Pony.ai Gen-7 Robotaxi에 도로시험 승인과 시험번호판을 발급했다. Pony.ai는 시험을 곧 시작한다고 밝혔으며, 실제 공도시험 개시·승객 운송·차량 수·ODD·안전요원 구성은 공개되지 않았다.",
+      "companies": [
+        "Pony.ai"
+      ],
+      "sources": [
+        {
+          "title": "Pony.ai: Changsha Robotaxi road-test approval",
+          "url": "https://ir.pony.ai/zh-hans/news-releases/news-release-details/pony-ai-inc-secures-regulatory-approval-begin-robotaxi-road"
+        },
+        {
+          "title": "华声在线·湖南日报: 长沙颁发自动驾驶汽车测试号牌",
+          "url": "https://changsha.voc.com.cn/news/202611/34393878.html"
+        }
+      ]
+    },
+    {
+      "id": "brussels-autolog-pilot-start-20261130",
+      "date": "2026-11-30",
+      "title": "브뤼셀 AutoLog 무인 로보밴 실증 개시",
+      "status": "차내 운전자 없는 원격감독 기술검증 개시",
+      "report_id": "2026-12-01",
+      "detail": "브뤼셀 AutoLog가 Neolix L4 로보밴 2대로 12개월 실증을 시작했다. 차량 내 운전자는 없고 원격 운영자가 상시 감독하며 필요 시 개입한다. 현재는 기술검증·매핑 단계이고 약 2km 배송·폐기물 회수 경로 운행은 검증 이후 계획이므로 상용 배송 개시는 아니다.",
+      "companies": [
+        "Neolix"
+      ],
+      "sources": [
+        {
+          "title": "City of Brussels: Autonomous delivery vans for urban logistics",
+          "url": "https://www.brussels.be/autonomous-delivery-vans-urban-logistics"
+        },
+        {
+          "title": "Neolix: Brussels AutoLog pilot",
+          "url": "https://www.neolix.ai/en/news/brussels-autolog-pilot/"
+        }
+      ]
+    },
+    {
+      "id": "seyond-lidar-production-1m-20261130",
+      "date": "2026-11-30",
+      "title": "Seyond 2026년 LiDAR 생산라인 하선량 100만 대 돌파",
+      "status": "연간 생산 이정표 달성·출하 및 장착 실적 아님",
+      "report_id": "2026-12-01",
+      "detail": "Seyond는 11월 30일 기준 2026년 LiDAR 제품 생산라인 하선량이 100만 대를 넘었다고 발표했다. 이는 생산 완료 수치이며 출하·납품·판매·차량 장착 100만 대를 뜻하지 않는다.",
+      "companies": [
+        "Seyond"
+      ],
+      "sources": [
+        {
+          "title": "PR Newswire Asia: Seyond 2026년 LiDAR 생산 100만 대",
+          "url": "https://www.prnasia.com/story/558501-1.shtml"
+        }
+      ]
+    },
+    {
+      "id": "weride-iso-24089-certification-20261130",
+      "date": "2026-11-30",
+      "title": "WeRide ISO 24089 소프트웨어 업데이트 엔지니어링 인증",
+      "status": "OTA·소프트웨어 업데이트 관리 프로세스 인증",
+      "report_id": "2026-12-01",
+      "detail": "WeRide는 DEKRA 평가를 거쳐 ISO 24089 차량 소프트웨어 업데이트 엔지니어링 인증을 획득했다고 발표했다. 이는 조직·프로젝트 차원의 OTA·SUMS 관리·검증·추적 프로세스 인증이며 특정 차량 성능, 개별 OTA, L4 운행허가 또는 형식승인이 아니다.",
+      "companies": [
+        "WeRide"
+      ],
+      "sources": [
+        {
+          "title": "WeRide: ISO 24089 Certification",
+          "url": "https://weride.ai/posts/knt9i5ip9p2xydwh6xtorwf1"
+        },
+        {
+          "title": "ISO: ISO 24089:2023 Road vehicles — Software update engineering",
+          "url": "https://www.iso.org/standard/77796.html"
+        }
+      ]
+    },
+    {
       "id": "gac-didi-r2-910-deliveries-20261127",
       "date": "2026-11-27",
       "title": "GAC·DiDi R2 Robotaxi 누적 910대 인도",
