@@ -1,7 +1,7 @@
 {
-  "count": 47,
+  "count": 48,
   "from_date": "2026-09-20",
-  "through_date": "2026-11-30",
+  "through_date": "2026-12-01",
   "records": [
     {
       "date": "2026-09-20",
@@ -799,6 +799,23 @@
           "name": "autonomous_driving_daily_2026-11-30.pptx",
           "path": "data/reports/2026-11-30/autonomous_driving_daily_2026-11-30.pptx",
           "sha256": "28b1402f549eb2b08785c9b86629bc69ca55d1114a03d390dbaf52428d85fa0b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "광주 L4 실증 개시·Pony.ai 창사 도로시험 승인",
+      "verification": "data/reports 폴더 스캔; SHA-256 기록",
+      "attachments": [
+        {
+          "name": "autonomous_driving_daily_2026-12-01.md",
+          "path": "data/reports/2026-12-01/autonomous_driving_daily_2026-12-01.md",
+          "sha256": "d27767f846474172ef4b3f9ea4bfd0b590704ece11752dc185ab397cb465d0d9"
+        },
+        {
+          "name": "autonomous_driving_daily_2026-12-01.pptx",
+          "path": "data/reports/2026-12-01/autonomous_driving_daily_2026-12-01.pptx",
+          "sha256": "ac9f093637d91a6f2eb7d103cddd33ae5a58f0874d0004e02185b7ed148f8e0a"
         }
       ]
     }
