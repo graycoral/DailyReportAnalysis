@@ -1,7 +1,7 @@
 {
-  "count": 48,
+  "count": 49,
   "from_date": "2026-09-20",
-  "through_date": "2026-12-01",
+  "through_date": "2026-12-02",
   "records": [
     {
       "date": "2026-09-20",
@@ -816,6 +816,23 @@
           "name": "autonomous_driving_daily_2026-12-01.pptx",
           "path": "data/reports/2026-12-01/autonomous_driving_daily_2026-12-01.pptx",
           "sha256": "ac9f093637d91a6f2eb7d103cddd33ae5a58f0874d0004e02185b7ed148f8e0a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Zoox 샌프란시스코 무인 승차 확대·Waymo AMD 제휴",
+      "verification": "data/reports 폴더 스캔; SHA-256 기록",
+      "attachments": [
+        {
+          "name": "autonomous_driving_daily_2026-12-02.md",
+          "path": "data/reports/2026-12-02/autonomous_driving_daily_2026-12-02.md",
+          "sha256": "2de7c6008e648fbae29055e1e4d6fe7a360a31d92efd8733ff23c48d74183763"
+        },
+        {
+          "name": "autonomous_driving_daily_2026-12-02.pptx",
+          "path": "data/reports/2026-12-02/autonomous_driving_daily_2026-12-02.pptx",
+          "sha256": "5ea09f6df909cc1b9e3f4e35a0ba7ac5bb6e3ca63e1d0146eea9958d1665f547"
         }
       ]
     }
