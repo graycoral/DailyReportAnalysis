@@ -4924,6 +4924,111 @@
   ],
   "events": [
     {
+      "id": "xpeng-guangzhou-fleet-expansion-plan-20261201",
+      "date": "2026-12-01",
+      "title": "XPENG 광저우 Robotaxi 수십 대에서 수백 대로 확대 계획",
+      "status": "차량군 확대 계획·플랫폼 협의",
+      "report_id": "2026-12-02",
+      "detail": "XPENG은 광저우 시험 차량군이 현재 수십 대이며 수백 대로 확대할 계획이라고 밝혔다. 글로벌 모빌리티 플랫폼과 여러 도시의 차량·택시 운영사와 기술 판매·운임 수익배분을 협의 중이나 상대방·계약·배치 일정은 공개하지 않았다.",
+      "companies": [
+        "XPENG"
+      ],
+      "sources": [
+        {
+          "title": "The Wall Street Journal: XPENG Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships [유료 기사]",
+          "url": "https://www.wsj.com/business/autos/xpeng-seeks-to-monetize-self-driving-technology-with-robotaxi-partnerships-524d1267"
+        },
+        {
+          "title": "XPENG: XPENG Maps Out Its Physical AI Vision",
+          "url": "https://www.xpeng.com/pressroom/news/01a11addc34ca0e70a9e8a0282360128"
+        }
+      ]
+    },
+    {
+      "id": "zoox-san-francisco-driverless-pilot-expansion-20261201",
+      "date": "2026-12-01",
+      "title": "Zoox 샌프란시스코 무인 무료승차 구역·시간 확대",
+      "status": "Driverless Pilot 확대",
+      "report_id": "2026-12-02",
+      "detail": "Zoox는 2026년 12월 1일 샌프란시스코 무료·초대 전용 Driverless Pilot의 승차 가능 구역을 도시 대부분으로 넓히고 운행시간을 매일 07:00부터 다음 날 02:00까지로 확대했다. 신형 목적형 로보택시를 추가했으나 대수는 공개하지 않았고 CPUC 유상 승객운송 허가는 확인되지 않았다.",
+      "companies": [
+        "Zoox"
+      ],
+      "sources": [
+        {
+          "title": "Zoox: Ride in San Francisco",
+          "url": "https://zoox.com/san-francisco"
+        },
+        {
+          "title": "California Public Utilities Commission: Autonomous Vehicle Program Permits Issued",
+          "url": "https://webproda.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/autonomous-vehicle-program-permits-issued"
+        },
+        {
+          "title": "Self Drive News: Zoox Expands San Francisco Robotaxi Service",
+          "url": "https://selfdrivenews.com/zoox-san-francisco-robotaxi-service-expansion/"
+        }
+      ]
+    },
+    {
+      "id": "waymo-amd-autonomous-compute-partnership-20261201",
+      "date": "2026-12-01",
+      "title": "Waymo·AMD 자율주행 컴퓨팅 다년 파트너십",
+      "status": "공급망 파트너십 체결",
+      "report_id": "2026-12-02",
+      "detail": "Waymo와 AMD는 AMD x86 임베디드 프로세서가 Waymo 자율주행 컴퓨팅 플랫폼의 인지·경로계획·실시간 차량제어를 지원하는 다년 전략적 파트너십을 발표했다. 계약금액·SKU·공급량·적용 차량 세대·전환 일정은 공개하지 않았다.",
+      "companies": [
+        "Waymo",
+        "AMD"
+      ],
+      "sources": [
+        {
+          "title": "Waymo: Waymo × AMD — Powering the Next Generation of Autonomous Driving Compute",
+          "url": "https://waymo.com/blog/2026/12/waymoxamd/"
+        },
+        {
+          "title": "AMD Newsroom: Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
+          "url": "https://newsroom.amd.com/"
+        }
+      ]
+    },
+    {
+      "id": "slovakia-automated-vehicle-operation-framework-effective-20261201",
+      "date": "2026-12-01",
+      "title": "슬로바키아 완전자동 운송 운영법제 발효",
+      "status": "법률·시행령 발효",
+      "report_id": "2026-12-02",
+      "detail": "법률 248/2026과 시행령 290/2026이 2026년 12월 1일 발효돼 완전자동 여객·화물 운송의 운영자 허가, 차량·ADS·ODD·도로구역 승인과 기술감독 절차를 마련했다. 특정 기업 허가나 상용서비스 개시는 확인되지 않았다.",
+      "companies": [],
+      "sources": [
+        {
+          "title": "Slov-Lex: Act No. 248/2026 Coll.",
+          "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2026/248/vyhlasene_znenie.html"
+        },
+        {
+          "title": "Slov-Lex: Decree No. 290/2026 Coll.",
+          "url": "https://static.slov-lex.sk/pdf/SK/ZZ/2026/290/ZZ_2026_290.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tier-iv-agentic-co-mlops-20261201",
+      "date": "2026-12-01",
+      "title": "TIER IV·NVIDIA 기반 에이전틱 Co-MLOps 공정 공개",
+      "status": "개발공정 공개",
+      "report_id": "2026-12-02",
+      "detail": "TIER IV는 Co-MLOps에 NVIDIA Cosmos·GPU 인프라·DRIVE AGX 평가를 결합해 데이터 준비, 학습, 합성데이터 생성, 온칩 평가·최적화를 AI 에이전트가 지원하는 개발공정을 공개했다. 최종 승인과 전략 결정은 엔지니어가 담당하며 차량시험·양산 적용·성능개선 수치는 확인되지 않았다.",
+      "companies": [
+        "TIER IV",
+        "NVIDIA"
+      ],
+      "sources": [
+        {
+          "title": "TIER IV: TIER IV Unveils Agentic AI-Driven Development",
+          "url": "https://tier4.co.jp/en/updates/press-release/20261201-tieriv-unveils-agentic-ai-driven-development"
+        }
+      ]
+    },
+    {
       "id": "gwangju-first-vehicle-road-test-start-20261130",
       "date": "2026-11-30",
       "title": "광주 실증도시 1호 차량 공도 실증 개시",
@@ -7706,9 +7811,67 @@
       "id": "acp-holdings",
       "label": "ACP Holdings",
       "kind": "기업"
+    },
+    {
+      "id": "amd",
+      "label": "AMD",
+      "kind": "기업"
     }
   ],
   "relations": [
+    {
+      "id": "zoox-san-francisco-driverless-pilot-expansion-20261201",
+      "from": "zoox",
+      "to": "san-francisco-bay-area",
+      "label": "무인 무료승차 구역·시간 확대",
+      "status": "Driverless Pilot 확대",
+      "report_id": "2026-12-02",
+      "evidence": "Zoox 공식 서비스 페이지와 CPUC 허가 목록은 샌프란시스코에서 차내 안전운전자 없는 무료·초대 전용 Driverless Pilot을 운영하며 유상 승객운송 허가는 확인되지 않는다는 점을 뒷받침한다.",
+      "sources": [
+        {
+          "title": "Zoox: Ride in San Francisco",
+          "url": "https://zoox.com/san-francisco"
+        },
+        {
+          "title": "California Public Utilities Commission: Autonomous Vehicle Program Permits Issued",
+          "url": "https://webproda.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/autonomous-vehicle-program-permits-issued"
+        }
+      ]
+    },
+    {
+      "id": "waymo-amd-autonomous-compute-20261201",
+      "from": "waymo",
+      "to": "amd",
+      "label": "자율주행 컴퓨팅 플랫폼 공급 협력",
+      "status": "다년 전략적 파트너십",
+      "report_id": "2026-12-02",
+      "evidence": "Waymo와 AMD 공식 발표는 AMD x86 임베디드 프로세서가 Waymo 자율주행 플랫폼의 인지·경로계획·실시간 차량제어를 지원하는 다년 전략적 파트너십을 명시한다.",
+      "sources": [
+        {
+          "title": "Waymo: Waymo × AMD — Powering the Next Generation of Autonomous Driving Compute",
+          "url": "https://waymo.com/blog/2026/12/waymoxamd/"
+        },
+        {
+          "title": "AMD Newsroom: Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
+          "url": "https://newsroom.amd.com/"
+        }
+      ]
+    },
+    {
+      "id": "tier-iv-nvidia-agentic-co-mlops-20261201",
+      "from": "tier-iv",
+      "to": "nvidia",
+      "label": "에이전틱 자율주행 개발공정 기술 통합",
+      "status": "개발공정 공개",
+      "report_id": "2026-12-02",
+      "evidence": "TIER IV 공식 발표는 Co-MLOps에 NVIDIA Cosmos·GPU 인프라·DRIVE AGX 평가를 결합한 에이전틱 개발공정을 명시한다.",
+      "sources": [
+        {
+          "title": "TIER IV: TIER IV Unveils Agentic AI-Driven Development",
+          "url": "https://tier4.co.jp/en/updates/press-release/20261201-tieriv-unveils-agentic-ai-driven-development"
+        }
+      ]
+    },
     {
       "id": "gac-didi-r2-910-deliveries-20261127",
       "from": "gac-group",
