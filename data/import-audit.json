@@ -1,7 +1,7 @@
 {
-  "count": 49,
+  "count": 50,
   "from_date": "2026-09-20",
-  "through_date": "2026-12-02",
+  "through_date": "2026-12-03",
   "records": [
     {
       "date": "2026-09-20",
@@ -833,6 +833,23 @@
           "name": "autonomous_driving_daily_2026-12-02.pptx",
           "path": "data/reports/2026-12-02/autonomous_driving_daily_2026-12-02.pptx",
           "sha256": "5ea09f6df909cc1b9e3f4e35a0ba7ac5bb6e3ca63e1d0146eea9958d1665f547"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Motional 라스베이거스 완전무인 상용 개시",
+      "verification": "data/reports 폴더 스캔; SHA-256 기록",
+      "attachments": [
+        {
+          "name": "autonomous_driving_daily_2026-12-03.md",
+          "path": "data/reports/2026-12-03/autonomous_driving_daily_2026-12-03.md",
+          "sha256": "bb6c3e7085caae694df0edbb4456ec356e58485bafd6e4e6d620c3a4b0b59b65"
+        },
+        {
+          "name": "autonomous_driving_daily_2026-12-03.pptx",
+          "path": "data/reports/2026-12-03/autonomous_driving_daily_2026-12-03.pptx",
+          "sha256": "2d5aa134e26e018dc7ce3969ff4796b8a002b03bdb33d79fc8fbf4c6cd7dbfff"
         }
       ]
     }
