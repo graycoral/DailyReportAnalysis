@@ -5446,6 +5446,28 @@
       ]
     },
     {
+      "id": "bolt-pony-ai-malaga-l4-plan-20261202",
+      "date": "2026-12-02",
+      "title": "Bolt·Pony.ai Málaga L4 이동서비스 단계적 도입 계획",
+      "status": "2027년 1분기 준비·안전요원 동승 감독운행 계획·실제 투입 전",
+      "report_id": "2026-12-03",
+      "detail": "Bolt와 Pony.ai는 Málaga시와 Gen-7 기반 L4 이동서비스를 준비하기로 합의했다. 첫 차량은 2027년 1분기 도착 예정이며 운영 인프라와 초기 ODD를 검증한 뒤 훈련된 안전요원이 탑승하는 감독운행부터 시작할 계획이다. 차량 수·ODD·개별 허가·driver-out 전환일·상용 개시일은 공개되지 않았고 실제 차량 투입은 확인되지 않았다.",
+      "companies": [
+        "Bolt",
+        "Pony.ai"
+      ],
+      "sources": [
+        {
+          "title": "Pony.ai: Bolt brings fully autonomous mobility solutions to Málaga",
+          "url": "https://blog.pony.ai/bolt-brings-fully-autonomous-mobility-solutions-to-malaga/"
+        },
+        {
+          "title": "Spain DGT: Marco de autorización de pruebas de vehículos automatizados",
+          "url": "https://www.dgt.es/muevete-con-seguridad/vehiculos-seguros/conduccion-automatizada/marco-pruebas-vehiculos-automatizados/"
+        }
+      ]
+    },
+    {
       "id": "waymo-bay-area-commercial-service-resumption-20261125",
       "date": "2026-11-25",
       "title": "Waymo San Francisco Bay Area 상용 무인 호출 점진 재개",
@@ -5531,6 +5553,32 @@
         {
           "title": "Motional: Motional Robotaxis Now Available on Uber in Las Vegas",
           "url": "https://motional.com/news/motional-robotaxis-now-available-uber-las-vegas"
+        }
+      ]
+    },
+    {
+      "id": "motional-uber-las-vegas-fully-driverless-launch-20261202",
+      "date": "2026-12-02",
+      "title": "Motional·Uber Las Vegas 완전무인 상용 승차 개시",
+      "status": "상용·완전무인 개시",
+      "report_id": "2026-12-03",
+      "detail": "Motional의 IONIQ 5 로보택시는 2026년 12월 2일 Las Vegas Uber망에서 차내 안전요원 없는 상용 승차를 시작했다. Strip 지정 승하차 지점·Downtown·쇼핑 및 엔터테인먼트 지역을 운행하며 공항과 고속도로는 제외된다. Reuters가 확인한 초기 앱 투입은 12대 미만이고 공식 발표는 차량 수를 공개하지 않았다.",
+      "companies": [
+        "Uber",
+        "현대자동차"
+      ],
+      "sources": [
+        {
+          "title": "Motional: Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+          "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+        },
+        {
+          "title": "Uber: Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+          "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx"
+        },
+        {
+          "title": "Reuters: Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
+          "url": "https://www.reuters.com/technology/hyundai-backed-motional-launches-driverless-robotaxis-uber-las-vegas-2026-12-02/"
         }
       ]
     },
@@ -8148,6 +8196,25 @@
       ]
     },
     {
+      "id": "bolt-pony-ai-malaga-l4-plan-20261202",
+      "from": "bolt",
+      "to": "pony-ai",
+      "label": "Málaga L4 도입 협력",
+      "status": "2027년 1분기 준비·안전요원 동승 감독운행 계획",
+      "report_id": "2026-12-03",
+      "evidence": "Pony.ai 공식 발표는 Bolt와 Málaga시가 Pony.ai Gen-7 기반 L4 이동서비스를 준비하고 첫 차량을 2027년 1분기에 도입한 뒤 운영 인프라·ODD 검증과 훈련된 안전요원 동승 감독운행을 거쳐 향후 무인·상용 서비스로 전환할 계획이라고 명시한다.",
+      "sources": [
+        {
+          "title": "Pony.ai: Bolt brings fully autonomous mobility solutions to Málaga",
+          "url": "https://blog.pony.ai/bolt-brings-fully-autonomous-mobility-solutions-to-malaga/"
+        },
+        {
+          "title": "Spain DGT: Marco de autorización de pruebas de vehículos automatizados",
+          "url": "https://www.dgt.es/muevete-con-seguridad/vehiculos-seguros/conduccion-automatizada/marco-pruebas-vehiculos-automatizados/"
+        }
+      ]
+    },
+    {
       "id": "xpeng-guangzhou-driverless-passenger-test-20261125",
       "from": "xpeng",
       "to": "guangzhou",
@@ -8167,9 +8234,9 @@
       "from": "motional",
       "to": "uber",
       "label": "Las Vegas 완전무인 Uber 승차 전환",
-      "status": "2026년 12월 초 계획·실제 전환 전",
-      "report_id": "2026-11-26",
-      "evidence": "Motional CEO는 Axios 인터뷰에서 Las Vegas의 Uber 승차를 2026년 12월 초 차량 운전원 없는 형태로 전환할 계획이라고 밝혔다. 현재 Motional 공식 서비스 설명은 차량 운전원이 탑승하는 감독형이다.",
+      "status": "완전무인 상용 승차 개시",
+      "report_id": "2026-12-03",
+      "evidence": "Motional과 Uber의 2026년 12월 2일 공식 발표는 Las Vegas Uber망에서 Motional IONIQ 5 로보택시의 차내 안전요원 없는 상용 승차가 실제 시작됐다고 명시한다. 이는 11월 25일 공개된 12월 초 전환 계획의 실행 상태 변경이다.",
       "sources": [
         {
           "title": "Axios: Motional retools for the robotaxi race",
@@ -8178,6 +8245,14 @@
         {
           "title": "Motional: Motional Robotaxis Now Available on Uber in Las Vegas",
           "url": "https://motional.com/news/motional-robotaxis-now-available-uber-las-vegas"
+        },
+        {
+          "title": "Motional: Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+          "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+        },
+        {
+          "title": "Uber: Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+          "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx"
         }
       ]
     },
