@@ -7941,6 +7941,111 @@
           "url": "https://www.theverge.com/transportation/997091/waymo-singapore-robotaxi-launch-2027"
         }
       ]
+    },
+    {
+      "id": "japan-mlit-l4-safety-measures-direction-20261203",
+      "date": "2026-12-03",
+      "title": "일본 L4 사고보고·리콜·개조검사 제도 방향 확정",
+      "status": "제도 정비 방침·시행 전",
+      "report_id": "2026-12-04",
+      "detail": "일본 국토교통성은 L4 시스템 안전에 중대한 영향을 줄 수 있는 사고·사태의 사용자 보고와 운수안전위원회 조사 연계, ADS 제작자의 리콜 책임, 기존 차량에 ADS를 후장착하는 L4 개조의 구조등변경검사를 제도화할 방침을 확정했다. 필요한 제도 정비 방향이며 시행 규정·개별 차량 승인·무인택시 상용 개시는 아니다.",
+      "companies": [],
+      "sources": [
+        {
+          "title": "일본 국토교통성: 안전한 자율주행차 보급을 위한 대책 방향",
+          "url": "https://www.mlit.go.jp/report/press/jidosha10_hh_000362.html"
+        },
+        {
+          "title": "일본 국토교통성: 차량안전대책검토회 별지",
+          "url": "https://www.mlit.go.jp/report/press/content/002049114.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eu-un-r185-ads-type-approval-publication-20261203",
+      "date": "2026-12-03",
+      "title": "EU 관보 UN R185 ADS 형식승인 규칙 게시",
+      "status": "규칙 게시·발효 전",
+      "report_id": "2026-12-04",
+      "detail": "EU는 관보 L 2026/2601에 M·N·L6·L7 차종의 ADS 형식승인을 위한 UN Regulation No. 185를 게시했다. 제조사 안전관리·안전사례, ODD 내 성능, DSSAD, 배치 후 감시·사고보고를 다루지만 개별 차량 승인이나 상용 운행 개시는 아니며 정확한 발효일은 2027년 1월 중 미확정이다.",
+      "companies": [],
+      "sources": [
+        {
+          "title": "EUR-Lex: UN Regulation No. 185 — Automated Driving Systems [2026/2601]",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/2601/oj"
+        },
+        {
+          "title": "UNECE: New UN regulation on Automated Driving Systems",
+          "url": "https://unece.org/media/Transport/Vehicle-Regulations/press/414913"
+        }
+      ]
+    },
+    {
+      "id": "tesla-ai45-chip-development-cancelled-20261202",
+      "date": "2026-12-02",
+      "title": "Tesla 차량용 AI4.5 칩 개발 중단 보도",
+      "status": "개발 중단 보도·회사 미확인",
+      "report_id": "2026-12-04",
+      "detail": "The Information은 Tesla가 메모리 대역폭 문제로 차량용 AI4.5 칩 개발을 중단했다고 보도했고 Reuters와 연합뉴스가 이를 보완 보도했다. Tesla의 공식 확인은 없으며 AI5·AI6 차량 적용 또는 저전력 단순화 버전은 검토안으로, 대체 칩·적용 차종·양산 일정은 결정·공개되지 않았다.",
+      "companies": [
+        "Tesla"
+      ],
+      "sources": [
+        {
+          "title": "The Information: Tesla Cancels AI Chip for Vehicles [유료 기사]",
+          "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap"
+        },
+        {
+          "title": "Reuters: Tesla scraps AI4.5 chip over memory bandwidth issues",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+        },
+        {
+          "title": "연합뉴스: 테슬라, 차세대 FSD칩 폐기…대역폭에 발목",
+          "url": "https://www.yna.co.kr/view/AKR20261203127600009"
+        }
+      ]
+    },
+    {
+      "id": "waymo-teen-accounts-six-cities-20261202",
+      "date": "2026-12-02",
+      "title": "Waymo 6개 도시 13~17세 무인 승차 계정 확대",
+      "status": "상용 무인 승객 대상 확대",
+      "report_id": "2026-12-04",
+      "detail": "Waymo는 Orlando·Miami·Tampa·Dallas·Houston·San Antonio에서 부모 또는 보호자 계정과 연결된 13~17세 이용자가 기존 서비스 지역 안에서 스스로 무인 승차를 요청할 수 있게 했다. 신규 도시·ODD·차량 수·운임·허가 변경은 발표하지 않았다.",
+      "companies": [
+        "Waymo"
+      ],
+      "sources": [
+        {
+          "title": "Waymo Help: Announcements — teen riders and automatic trip sharing",
+          "url": "https://support.google.com/waymo/announcements/12766613?hl=en"
+        },
+        {
+          "title": "Waymo Help: Now welcoming teen riders in six cities",
+          "url": "https://support.google.com/waymo/answer/19013937"
+        }
+      ]
+    },
+    {
+      "id": "tesla-robotaxi-autonomous-miles-10m-20261202",
+      "date": "2026-12-02",
+      "title": "Tesla Robotaxi 누적 자율주행 1천만 마일 공개",
+      "status": "회사 공개 누적치",
+      "report_id": "2026-12-04",
+      "detail": "Tesla Robotaxi 공식 채널과 실시간 페이지는 누적 자율주행 거리가 1천만 마일을 넘었다고 공개했다. 카운터는 유료 승차·시험, Model Y·Cybercab, 원격지원 또는 원격제어 비중을 분리하지 않고, 2026년 10월 18일까지 약 310만 마일을 다룬 고정 안전 결과와 같은 범위인지 확인되지 않았다.",
+      "companies": [
+        "Tesla"
+      ],
+      "sources": [
+        {
+          "title": "Tesla: Robotaxi Safety Report",
+          "url": "https://www.tesla.com/robotaxi/safety"
+        },
+        {
+          "title": "RuntimeWire: Tesla Robotaxi says it has passed 10 million autonomous miles",
+          "url": "https://runtimewire.com/article/tesla-robotaxi-says-it-has-passed-10-million-autonomous-miles"
+        }
+      ]
     }
   ],
   "entities": [
