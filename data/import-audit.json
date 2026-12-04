@@ -1,7 +1,7 @@
 {
-  "count": 50,
+  "count": 51,
   "from_date": "2026-09-20",
-  "through_date": "2026-12-03",
+  "through_date": "2026-12-04",
   "records": [
     {
       "date": "2026-09-20",
@@ -850,6 +850,23 @@
           "name": "autonomous_driving_daily_2026-12-03.pptx",
           "path": "data/reports/2026-12-03/autonomous_driving_daily_2026-12-03.pptx",
           "sha256": "2d5aa134e26e018dc7ce3969ff4796b8a002b03bdb33d79fc8fbf4c6cd7dbfff"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Tesla AI4.5 개발 중단·EU UN R185 관보 게시",
+      "verification": "data/reports 폴더 스캔; SHA-256 기록",
+      "attachments": [
+        {
+          "name": "autonomous_driving_daily_2026-12-04.md",
+          "path": "data/reports/2026-12-04/autonomous_driving_daily_2026-12-04.md",
+          "sha256": "6b924766a64195272abe3583e2d123620011d2d8c49cb9335211e2baf2fbaf3f"
+        },
+        {
+          "name": "autonomous_driving_daily_2026-12-04.pptx",
+          "path": "data/reports/2026-12-04/autonomous_driving_daily_2026-12-04.pptx",
+          "sha256": "7981f91876d70e28af0098b7735f8a7b95c007f47b7573a4849824a630cc6546"
         }
       ]
     }
